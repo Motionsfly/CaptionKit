@@ -11,11 +11,10 @@ and shows an **Update** button inside the panel when a new version is out.
 - Marathi / Hindi captions work with the AMS calligraphy fonts (converted automatically)
 - Customize preview shows the style card's text, sharp and complete; switch to your own caption
 
-**Download:** [Windows + Mac installers](https://github.com/Motionsfly/CaptionKit/releases/download/v2.6.0/CaptionKit_v2.6.0_Installers.zip)
+**Download:** from your Gumroad library → https://officialmotionsfly.gumroad.com/l/captionkit
 
 - 🛒 Buy CaptionKit: https://officialmotionsfly.gumroad.com/
 - 📦 Updates: open the panel → **Update** (or ⚙ → About → *Check for updates*)
-- 🗂 All versions: see [Releases](https://github.com/Motionsfly/CaptionKit/releases)
 - 📧 Support: business.motionsfly@gmail.com · Instagram [@off.motionsfly](https://www.instagram.com/off.motionsfly/)
 
 > A valid CaptionKit license is required to use the plugin and to install updates.

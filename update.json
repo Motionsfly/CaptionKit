@@ -9,12 +9,7 @@
     "Customize preview shows the style card's text sharp and complete; Sample text / My caption switch",
     "New animations: bounce drop, elastic, spin, stretch, letter drop"
   ],
-  "message": "After updating, restart After Effects / Premiere Pro once so the new fonts appear.",
+  "message": "Download the new version from your Gumroad library (same link you bought it from), run the installer, then restart After Effects / Premiere Pro.",
   "critical": false,
-  "download": "https://github.com/Motionsfly/CaptionKit/releases/download/v2.6.0/CaptionKit_v2.6.0_Plugin.zip",
-  "mirrors": [],
-  "size": 133967957,
-  "sha256": "3bd997b94de2c6ac2c5fb035699891039dc708a8940603d97f90d5ae6a0278fa",
-  "installer": "https://github.com/Motionsfly/CaptionKit/releases/download/v2.6.0/CaptionKit_v2.6.0_Installers.zip",
-  "page": "https://officialmotionsfly.gumroad.com/l/captionkit?wanted=true"
+  "page": "https://officialmotionsfly.gumroad.com/l/captionkit"
 }

@@ -1,23 +1,20 @@
 {
-  "version": "1.9.2",
-  "date": "2026-10-26",
-  "title": "18 Reel Type styles + 28 classic font pairings",
+  "version": "2.6.0",
+  "date": "2026-12-04",
+  "title": "84 new styles, your fonts, Marathi calligraphy, sharp Customize preview",
   "notes": [
-    "New \"Reel Type\" styles: lowercase Helvetica-style text with red, green and gold serif-italic accents and soft glow",
-    "28 new classic font pairings (Jost × Baskerville, Bebas × Roboto Slab, League Gothic × Alex Brush, Bodoni × Inter, Cinzel, Pinyon Script and more)",
-    "36 new fonts included and installed automatically",
-    "Stack styles fixed: lines no longer overlap and words are split better",
-    "Highlighted words no longer touch the next word",
-    "Sharper, smoother style previews; still previews now show the full caption"
+    "84 new styles: Podcast, Music, Gaming, Documentary, Motivation, Vlog, Comedy, News, Marathi",
+    "New fonts: Bolton, JMH Typewriter, Anime Ace, Papernotes, Romance Delighter, AMS Marathi calligraphy and more",
+    "Marathi / Hindi captions in AMS Anaram, Bhagyshri, DG-Aarambh (converted automatically)",
+    "Customize preview shows the style card's text sharp and complete; Sample text / My caption switch",
+    "New animations: bounce drop, elastic, spin, stretch, letter drop"
   ],
   "message": "After updating, restart After Effects / Premiere Pro once so the new fonts appear.",
   "critical": false,
-  "download": "https://github.com/Motionsfly/CaptionKit/releases/download/v1.9.2/CaptionKit_v1.9.2_Plugin.zip",
-  "mirrors": [
-    "https://raw.githubusercontent.com/Motionsfly/CaptionKit/main/releases/CaptionKit_v1.9.2_Plugin.zip",
-    "https://cdn.jsdelivr.net/gh/Motionsfly/CaptionKit@main/releases/CaptionKit_v1.9.2_Plugin.zip"
-  ],
-  "size": 11324125,
-  "sha256": "33ed15c56eb3acdb89bede158df442c0766e8990d0ad576118457b0548cc6cc5",
+  "download": "https://github.com/Motionsfly/CaptionKit/releases/download/v2.6.0/CaptionKit_v2.6.0_Plugin.zip",
+  "mirrors": [],
+  "size": 133967957,
+  "sha256": "3bd997b94de2c6ac2c5fb035699891039dc708a8940603d97f90d5ae6a0278fa",
+  "installer": "https://github.com/Motionsfly/CaptionKit/releases/download/v2.6.0/CaptionKit_v2.6.0_Installers.zip",
   "page": "https://officialmotionsfly.gumroad.com/l/captionkit?wanted=true"
 }

@@ -1,0 +1,27 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-07",
+  "title": "390 caption styles, 142 fonts, live reel guides, CaptionKit Pro + Web app",
+  "notes": [
+    "390 caption styles in 32 categories (all new CaptionKit plugin styles incl. Marathi, Podcast, Music, Viral, Emoji)",
+    "142 fonts, installed automatically with the app (Marathi AMS + Devanagari included)",
+    "Live Instagram Reels, YouTube Shorts and TikTok safe-zone guides",
+    "Resizable preview: drag the bar under the video",
+    "CaptionKit Pro subscription (monthly / 6 months / yearly)",
+    "New: CaptionKit Web at motionsfly.com/app"
+  ],
+  "message": "Download the new version from your Gumroad library, run the installer, then open CaptionKit again.",
+  "critical": false,
+  "download": { "page": "https://app.gumroad.com/library" },
+  "web": {
+    "version": "1.1.0",
+    "date": "2026-12-07",
+    "title": "CaptionKit Web is live",
+    "notes": [
+      "The full CaptionKit editor in your browser: 390 styles, timeline, guides, Text to Speech",
+      "Free in-browser Whisper captions or your own AI keys",
+      "Export MP4 with burned-in captions, SRT, VTT and TXT"
+    ],
+    "critical": false
+  }
+}

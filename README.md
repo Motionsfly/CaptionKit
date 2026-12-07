@@ -13,6 +13,11 @@ and shows an **Update** button inside the panel when a new version is out.
 
 **Download:** from your Gumroad library → https://officialmotionsfly.gumroad.com/l/captionkit
 
+## CaptionKit App (desktop + web)
+The standalone **CaptionKit App** (Windows / macOS) and **CaptionKit Web** (https://motionsfly.com/app/) read
+`software.json` in this repository and show an *Update available* bar when a new version is published.
+To announce an update: raise `version` (desktop) or `web.version` (web app), edit the `notes`, commit.
+
 - 🛒 Buy CaptionKit: https://officialmotionsfly.gumroad.com/
 - 📦 Updates: open the panel → **Update** (or ⚙ → About → *Check for updates*)
 - 📧 Support: business.motionsfly@gmail.com · Instagram [@off.motionsfly](https://www.instagram.com/off.motionsfly/)
